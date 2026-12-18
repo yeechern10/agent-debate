@@ -1,0 +1,7 @@
+# Neutral arbitration
+
+Before R1 freeze explicit hard constraints and a measurable interpretation of each criterion. Default maximum points are correctness 30, evidence 25, requirements 20, feasibility and risk 15, counterarguments 10. Adjust only before opening, retaining 100 total. Verify critical claims independently against original sources or isolated reproduction. Record method, source, date, result and unresolved contradictions. Mark unverifiable claims explicitly. Do not award points for rhetoric or agent identity.
+
+At judgment fill templates/verdict.md. First gate eligibility against each hard constraint. A failed constraint disqualifies a proposal regardless of score. Flag unproven gates and withhold endorsement if material. For each contender give points earned out of each frozen weight with a specific reason and sum. Explain uncertainty and any tie. Use exactly A, B, hybrid, neither or inconclusive under Debate result. Neither means both fail. Inconclusive means insufficient discrimination. Separate competitive result from recommended action.
+
+If synthesis could win, offer the same concrete hybrid for independent criticism by both within remaining limits. Record objections and revisions. Label any untested synthesis or materially changed version unvalidated. Include confidence, decisive evidence, why alternatives lost, disagreements, risks, reversal conditions, next steps, relative links to rounds, budget exceptions, missing material and recovery disclosures. Summarize concisely in chat with a verdict link. Owner retains the decision.

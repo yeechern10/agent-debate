@@ -1,0 +1,26 @@
+{
+  "mode": "assigned",
+  "first": "A",
+  "order": "sequential",
+  "minutes": 30,
+  "reserve": 5,
+  "max_rounds": 9,
+  "weights": {
+    "correctness": 30,
+    "evidence": 25,
+    "requirements": 20,
+    "feasibility_risk": 15,
+    "counterarguments": 10
+  },
+  "limits": {},
+  "A": {
+    "agent": "",
+    "model": "",
+    "effort": ""
+  },
+  "B": {
+    "agent": "",
+    "model": "",
+    "effort": ""
+  }
+}
